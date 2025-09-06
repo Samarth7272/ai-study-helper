@@ -43,10 +43,10 @@ export default function ResultTabs({ results }: { results: any }) {
         )}
 
         {tab === "Flashcard" && (
-          <Flashcard card={results.Flashcard || []} />
+          <Flashcard cards={results.Flashcard || []} />
         )}
 
-        {tab === "quiz" && <Quiz quiz={results.quiz || []} />}
+        {tab === "quiz" && <Quiz questions={results.quiz || []} />}
       </div>
     </div>
   );
