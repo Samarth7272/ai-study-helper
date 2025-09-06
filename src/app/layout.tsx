@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Providers from "@/components/Providers";
+
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -32,7 +34,10 @@ export default function RootLayout({
               Upload notes → AI generates summary, flashcards & quizzes
             </p>
           </header>
+        <Providers>
           {children}
+        </Providers>
+
         </main>
       </body>
     </html>
