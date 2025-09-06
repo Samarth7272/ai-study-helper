@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📚 AI Study Hub
+An AI-powered platform that helps students revise faster by turning their notes into **summaries, flashcards, and practice quizzes**.  
 
-## Getting Started
+## 🚀 Problem
+Students often struggle with revising huge notes before exams. Reading everything again is time-consuming and inefficient.
 
-First, run the development server:
+## 💡 Solution
+Upload your notes → AI automatically generates:
+- **Summaries** → Condensed version of key concepts.
+- **Flashcards** → Question-answer style revision cards.
+- **Quizzes** → Practice multiple-choice questions for self-testing.
 
+This makes last-minute revision **fast, focused, and effective**.
+
+---
+
+## 🛠️ Tech Stack
+- **Frontend:** [Next.js](https://nextjs.org/) (TypeScript, Tailwind CSS)
+- **Backend:** Next.js API Routes
+- **Database:** MongoDB or PostgreSQL
+- **AI Integration:** OpenAI API (can swap with Hugging Face / LangChain)
+- **Auth:** NextAuth.js (Google Login)
+
+---
+
+## 📦 Features (MVP)
+- Upload notes (text or files like PDF/DOCX).
+- AI-generated summaries, flashcards, and quizzes.
+- Clean dashboard with tabs for outputs.
+- Copy/download results.
+
+### 🎯 Stretch Features
+- Save notes & results with authentication.
+- Organize by subjects/folders.
+- Share study sets with friends.
+
+---
+
+## ⚡ Getting Started
+
+### 1. Clone the repo
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+git clone https://github.com/your-username/ai-study-hub.git
+cd ai-study-hub

@@ -19,15 +19,21 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
+      <body>
+        <main className="min-h-screen p-8 max-w-4xl mx-auto">
+          <header className="mb-8">
+            <h1 className="text-3xl font-semibold">AI Study Hub</h1>
+            <p className="text-sm text-gray-600">
+              Upload notes → AI generates summary, flashcards & quizzes
+            </p>
+          </header>
+          {children}
+        </main>
       </body>
     </html>
   );
