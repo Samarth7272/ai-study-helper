@@ -42,3 +42,4 @@ This makes last-minute revision **fast, focused, and effective**.
 ```bash
 git clone https://github.com/your-username/ai-study-hub.git
 cd ai-study-hub
+.
